@@ -118,7 +118,7 @@ dotnet publish -c Release -r win-x64 -o publish
 
 ## Run in Docker
 
-The image is a self-contained single-file build on a chiseled (distroless, non-root) Ubuntu base, about 170 MB.
+The image runs on the chiseled (distroless, non-root) Ubuntu ASP.NET Core runtime base.
 
 ```powershell
 docker build -t finviz-mcp-server .
